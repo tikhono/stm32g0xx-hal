@@ -1,0 +1,12 @@
+[package]
+name = "pin-docs"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Generates src/gpio_docs/*.rs (per-pin hover docs) from stm32-data"
+
+# Host tool, not part of the HAL build.
+[workspace]
+
+[dependencies]
+serde_json = "1"
